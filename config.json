@@ -1,0 +1,187 @@
+{
+  "_leia": "Edite este arquivo no GitHub/Cloudflare e publique: os usuarios recebem na proxima vez que abrirem a Tela. Veja o GUIA-CONFIG.md. Campos que nao existirem ou vierem errados voltam ao padrao da extensao.",
+  "schema": 1,
+  "versao": "2026-12-05-1",
+  "aviso": {
+    "ativo": false,
+    "tipo": "info",
+    "texto": ""
+  },
+  "versaoMinima": "",
+  "unidades": [
+    "CO JAD FORTALEZA",
+    "ML / LM / CB / TL FORTALEZA 01",
+    "CO JUAZEIRO DO NORTE 01",
+    "CO SOBRAL 01",
+    "LM IGUATU 01",
+    "LM PEDRA BRANCA 01",
+    "CO CAXIAS 01",
+    "CO TERESINA 01 FL"
+  ],
+  "unidadesForcar": false,
+  "custodia": [
+    "abandono",
+    "apreensao fiscal de documento e/ou mercadoria",
+    "atraso transporte",
+    "ausente",
+    "ausente 3",
+    "avaria / dano parcial",
+    "avaria / dano total",
+    "busca",
+    "cancelada - erro na impressao do conhecimento ou etiqueta",
+    "cancelada - solicitacao do cliente",
+    "cancelamento transporte",
+    "destinatario desconhecido",
+    "destinatario solicitou retirar na unidade",
+    "devolucao por instrucao do remetente",
+    "devolucao por instrucao matriz",
+    "devolucao por instrucao remetente",
+    "devolucao recusada",
+    "em analise no posto fiscal",
+    "endereco em zona rural",
+    "endereco insuficiente",
+    "endereco nao localizado",
+    "entrega parcial",
+    "erro do emissor",
+    "extravio parcial",
+    "falha entrega",
+    "falta de acareacao / parcial",
+    "falta de acareacao / total",
+    "falta de comprovante de devolucao / total",
+    "falta de comprovante de entrega / total",
+    "fechado",
+    "fim prazo de armazenagem / retirada vencida",
+    "furto / roubo",
+    "indenizacao recusada",
+    "indicio violacao",
+    "liberado",
+    "mercadoria chegou avariada",
+    "mudou-se",
+    "nao entrou na unidade",
+    "numero nao localizado",
+    "perda por prazo sla / parcial",
+    "recusado",
+    "recusado - divergencia de pedido",
+    "reitineracao - erro de endereco",
+    "restricao de acesso / movimentacao",
+    "retencao fiscal de documento e/ou mercadoria",
+    "retirada efetuada pelo motorista",
+    "saida fiscalizacao",
+    "sinistro / acidente transporte",
+    "solicitacao de acareacao",
+    "solicitacao entrega futura",
+    "tempo de espera excedido no destinatario",
+    "temporal",
+    "termo de irregularidade",
+    "trafego interrompido"
+  ],
+  "operacoes": {
+    "unidadeSoEm": [
+      "TRANSFERENCIA",
+      "TRANSFERIDO"
+    ]
+  },
+  "regras": {
+    "diasAlerta": 3,
+    "concorrenciaPadrao": 4
+  },
+  "resumo": {
+    "colunas": [
+      {
+        "titulo": "CTE",
+        "campo": "cte",
+        "largura": 20
+      },
+      {
+        "titulo": "Código bipado",
+        "campo": "codigo",
+        "largura": 24
+      },
+      {
+        "titulo": "Shipment ID",
+        "campo": "shipment",
+        "largura": 20
+      },
+      {
+        "titulo": "Tomador",
+        "campo": "tomador",
+        "largura": 38
+      },
+      {
+        "titulo": "Último status",
+        "campo": "status",
+        "largura": 32
+      },
+      {
+        "titulo": "Data",
+        "campo": "data",
+        "largura": 12
+      },
+      {
+        "titulo": "Hora",
+        "campo": "hora",
+        "largura": 8
+      },
+      {
+        "titulo": "Unidade",
+        "campo": "unidadeSoTransf",
+        "largura": 32
+      },
+      {
+        "titulo": "Ponto destino",
+        "campo": "pontoDestino",
+        "largura": 32
+      },
+      {
+        "titulo": "Dias sem movimentação",
+        "campo": "dias",
+        "largura": 12
+      },
+      {
+        "titulo": "Valor da remessa (R$)",
+        "campo": "valor",
+        "largura": 20
+      }
+    ]
+  },
+  "historico": {
+    "prefixo": [
+      "cte",
+      "tomador"
+    ],
+    "ocultar": []
+  },
+  "observacoes": {
+    "prefixo": [
+      "cte"
+    ],
+    "ocultar": [
+      "Nota Fiscal"
+    ]
+  },
+  "planilha": {
+    "prefixoArquivo": "status-cte",
+    "abas": {
+      "resumo": {
+        "ativa": true,
+        "nome": "Resumo"
+      },
+      "divergencias": {
+        "ativa": true,
+        "nome": "Divergências"
+      },
+      "historico": {
+        "ativa": true,
+        "nome": "Histórico"
+      },
+      "observacoes": {
+        "ativa": true,
+        "nome": "Observações"
+      }
+    }
+  },
+  "tema": {
+    "variaveis": {},
+    "css": ""
+  }
+}
