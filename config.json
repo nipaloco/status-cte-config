@@ -1,7 +1,7 @@
 {
   "_leia": "Edite este arquivo no GitHub/Cloudflare e publique: os usuarios recebem na proxima vez que abrirem a Tela. Veja o GUIA-CONFIG.md. Campos que nao existirem ou vierem errados voltam ao padrao da extensao.",
   "schema": 1,
-  "versao": "2026-12-05-1",
+  "versao": "2026-12-18-2",
   "aviso": {
     "ativo": false,
     "tipo": "info",
@@ -83,7 +83,8 @@
   },
   "regras": {
     "diasAlerta": 3,
-    "concorrenciaPadrao": 4
+    "concorrenciaPadrao": 4,
+    "diasVencer": 3
   },
   "resumo": {
     "colunas": [
@@ -91,11 +92,6 @@
         "titulo": "CTE",
         "campo": "cte",
         "largura": 20
-      },
-      {
-        "titulo": "Código bipado",
-        "campo": "codigo",
-        "largura": 24
       },
       {
         "titulo": "Shipment ID",
@@ -136,6 +132,16 @@
         "titulo": "Dias sem movimentação",
         "campo": "dias",
         "largura": 12
+      },
+      {
+        "titulo": "Age",
+        "campo": "age",
+        "largura": 22
+      },
+      {
+        "titulo": "Data de validade",
+        "campo": "validade",
+        "largura": 16
       },
       {
         "titulo": "Valor da remessa (R$)",
